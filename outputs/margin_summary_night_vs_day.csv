@@ -1,0 +1,3 @@
+band,orders,margin_per_order_allocated,margin_per_order_incl_zero_nights,total_margin_incl_zero_nights,refund_margin_impact,margin_per_order_after_refunds
+night,29343,-21.521774515216578,-21.521774515216578,-631513.4296,-83379.6216,-24.363325195106157
+day,144383,97.17427785265578,97.17427785265578,14030313.7592,-330832.20499999996,94.88292634312903
